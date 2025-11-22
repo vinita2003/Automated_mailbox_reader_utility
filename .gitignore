@@ -1,0 +1,9 @@
+# Dependency folders
+/node_modules
+
+# AWS Lambda environment files/logs
+/*.zip
+
+# Configuration/Credential files (IMPORTANT!)
+.env
+config.json
